@@ -1,0 +1,1 @@
+# .gcloudignore\n# This file specifies files that should not be uploaded to Cloud\n# when using `gcloud run deploy`\n\nnode_modules/\n.next/\n.git/\n.github/\n.gitignore\n.env.local\n.env*.local\nnpm-debug.log*\nyarn-debug.log*\nyarn-error.log*\n.vscode/\n.idea/\n*.swp\n*.swo\n.DS_Store\nREADME.md\nCONTRIBUTING.md\nARCHITECTURE.md\n*.md\n

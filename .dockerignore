@@ -1,0 +1,1 @@
+node_modules\n.next\n.git\n.gitignore\n.env.local\n.env.*.local\nnpm-debug.log*\nyarn-debug.log*\nyarn-error.log*\n.vscode\n.idea\n*.swp\n*.swo\nDOCKERFILE\ndocker-compose*.yml\n.DS_Store\n
